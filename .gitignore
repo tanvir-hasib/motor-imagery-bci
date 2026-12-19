@@ -1,0 +1,22 @@
+# Raw and derived EEG data (not redistributable / large)
+data/
+derivatives/
+*.mat
+*.edf
+*.fif
+*.npz
+*.xdf
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
