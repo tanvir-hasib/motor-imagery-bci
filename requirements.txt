@@ -1,0 +1,13 @@
+# Python 3.10+
+# Install the CUDA build of PyTorch separately from https://pytorch.org (e.g. CUDA 12.6 wheels).
+# For exact versions of a working environment, run: pip freeze > requirements-lock.txt
+numpy
+scipy
+pandas
+matplotlib
+scikit-learn
+mne>=1.6
+pyriemann>=0.6
+torch>=2.0
+pylsl>=1.16
+jupyter
